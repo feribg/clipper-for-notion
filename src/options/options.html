@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Notion Clipper — Settings</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <main>
+    <h1>Notion Clipper</h1>
+    <p class="hint">
+      Create an internal integration at
+      <a href="https://www.notion.so/my-integrations" target="_blank" rel="noopener">notion.so/my-integrations</a>,
+      then share both databases with it (<em>⋯ → Connections → your integration</em>).
+      Database fields accept either the raw ID or the full Notion URL of the database.
+    </p>
+
+    <label class="field">
+      <span>Integration token</span>
+      <input id="token" type="password" placeholder="ntn_… or secret_…" autocomplete="off" />
+    </label>
+
+    <label class="field">
+      <span>Reading List database (ID or URL)</span>
+      <input id="reading-list-id" type="text" autocomplete="off" />
+    </label>
+
+    <label class="field">
+      <span>Projects database (ID or URL) — optional</span>
+      <input id="projects-id" type="text" autocomplete="off" placeholder="Leave empty if you don't tag clips by project" />
+    </label>
+
+    <div class="buttons">
+      <button id="connect" class="primary">Connect &amp; Save</button>
+      <button id="refresh" hidden>Refresh cache now</button>
+    </div>
+
+    <div id="status" class="status" hidden></div>
+
+    <section id="summary" hidden>
+      <h2>Detected configuration</h2>
+      <table id="mapping-table"></table>
+      <p class="hint" id="cache-info"></p>
+    </section>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

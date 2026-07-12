@@ -1,0 +1,96 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main id="app">
+    <section id="loading" class="panel">
+      <div class="spinner"></div>
+    </section>
+
+    <section id="setup" class="panel" hidden>
+      <p>Notion Clipper isn't configured yet.</p>
+      <button id="open-options" class="primary">Open Settings</button>
+    </section>
+
+    <section id="form" class="panel" hidden>
+      <div id="dupe-exact" class="banner warn" hidden></div>
+
+      <label class="field">
+        <span class="label">Title</span>
+        <input id="title" type="text" autocomplete="off" />
+      </label>
+
+      <div class="field" id="meaning-field">
+        <span class="label">Meaning</span>
+        <div id="meaning-chips" class="chips"></div>
+      </div>
+
+      <div class="field" id="project-field">
+        <span class="label">Projects <small id="project-hint">(none = Unsorted)</small></span>
+        <input id="project-filter" type="search" placeholder="Filter projects…" hidden />
+        <div id="project-chips" class="chips scrollable"></div>
+      </div>
+
+      <div class="field">
+        <span class="label">Content <small id="content-status"></small></span>
+        <textarea id="content" rows="7" spellcheck="false"></textarea>
+      </div>
+
+      <div id="dropzone" class="dropzone">
+        <span id="dropzone-label">Drop a file here, or click to attach</span>
+        <div id="file-info" hidden>
+          <span id="file-name"></span>
+          <button id="file-remove" type="button" title="Remove file">✕</button>
+        </div>
+        <input id="file-input" type="file" hidden />
+      </div>
+
+      <details id="more">
+        <summary>More</summary>
+        <label class="field" id="url-field">
+          <span class="label">URL</span>
+          <input id="url" type="text" autocomplete="off" />
+        </label>
+        <label class="field" id="doctype-row" hidden>
+          <span class="label">Type</span>
+          <select id="doctype-select"></select>
+        </label>
+        <label class="field" id="score-row" hidden>
+          <span class="label">Score</span>
+          <select id="score-select"></select>
+        </label>
+        <label class="field" id="readstate-status-row" hidden>
+          <span class="label">Read state</span>
+          <select id="readstate-select"></select>
+        </label>
+        <label class="field checkbox-row" id="readstate-checkbox-row" hidden>
+          <input id="readstate-checkbox" type="checkbox" />
+          <span class="label" id="readstate-checkbox-label">Read</span>
+        </label>
+        <div id="edit-actions" hidden>
+          <label class="field checkbox-row">
+            <input id="replace-body" type="checkbox" />
+            <span class="label">Replace page body with content above</span>
+          </label>
+          <div class="edit-buttons">
+            <button id="save-as-new" type="button">Save as new clip</button>
+            <button id="trash-existing" type="button" class="danger">Move to Trash</button>
+          </div>
+        </div>
+      </details>
+
+      <div id="dupe-similar" class="similar" hidden>
+        <span class="label">Similar clips</span>
+        <ul id="similar-list"></ul>
+      </div>
+
+      <button id="save" class="primary">Save to Notion</button>
+      <div id="status" class="status" hidden></div>
+    </section>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

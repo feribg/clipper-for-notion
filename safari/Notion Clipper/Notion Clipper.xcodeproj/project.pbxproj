@@ -1,0 +1,617 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E0CD5158300303B800ADC42A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0CD5157300303B800ADC42A /* AppDelegate.swift */; };
+		E0CD515C300303B800ADC42A /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = E0CD515A300303B800ADC42A /* Main.html */; };
+		E0CD515E300303B800ADC42A /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = E0CD515D300303B800ADC42A /* Icon.png */; };
+		E0CD5160300303B800ADC42A /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = E0CD515F300303B800ADC42A /* Style.css */; };
+		E0CD5162300303B800ADC42A /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = E0CD5161300303B800ADC42A /* Script.js */; };
+		E0CD5164300303B800ADC42A /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0CD5163300303B800ADC42A /* ViewController.swift */; };
+		E0CD5167300303B800ADC42A /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E0CD5165300303B800ADC42A /* Main.storyboard */; };
+		E0CD5169300303B900ADC42A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E0CD5168300303B900ADC42A /* Assets.xcassets */; };
+		E0CD5170300303B900ADC42A /* Notion Clipper Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E0CD516F300303B900ADC42A /* Notion Clipper Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E0CD5175300303B900ADC42A /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0CD5174300303B900ADC42A /* SafariWebExtensionHandler.swift */; };
+		E0CD5187300303BA00ADC42A /* options in Resources */ = {isa = PBXBuildFile; fileRef = E0CD5181300303BA00ADC42A /* options */; };
+		E0CD5188300303BA00ADC42A /* popup in Resources */ = {isa = PBXBuildFile; fileRef = E0CD5182300303BA00ADC42A /* popup */; };
+		E0CD5189300303BA00ADC42A /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = E0CD5183300303BA00ADC42A /* background.js */; };
+		E0CD518A300303BA00ADC42A /* icons in Resources */ = {isa = PBXBuildFile; fileRef = E0CD5184300303BA00ADC42A /* icons */; };
+		E0CD518B300303BA00ADC42A /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = E0CD5185300303BA00ADC42A /* manifest.json */; };
+		E0CD518C300303BA00ADC42A /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = E0CD5186300303BA00ADC42A /* content.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E0CD5171300303B900ADC42A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E0CD514C300303B800ADC42A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E0CD516E300303B900ADC42A;
+			remoteInfo = "Notion Clipper Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E0CD517C300303B900ADC42A /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E0CD5170300303B900ADC42A /* Notion Clipper Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		E0CD5154300303B800ADC42A /* Notion Clipper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Notion Clipper.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0CD5157300303B800ADC42A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		E0CD515B300303B800ADC42A /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		E0CD515D300303B800ADC42A /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		E0CD515F300303B800ADC42A /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		E0CD5161300303B800ADC42A /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		E0CD5163300303B800ADC42A /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		E0CD5166300303B800ADC42A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		E0CD5168300303B900ADC42A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E0CD516A300303B900ADC42A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E0CD516F300303B900ADC42A /* Notion Clipper Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Notion Clipper Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0CD5174300303B900ADC42A /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		E0CD5176300303B900ADC42A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E0CD5181300303BA00ADC42A /* options */ = {isa = PBXFileReference; lastKnownFileType = folder; name = options; path = ../../../dist/options; sourceTree = "<group>"; };
+		E0CD5182300303BA00ADC42A /* popup */ = {isa = PBXFileReference; lastKnownFileType = folder; name = popup; path = ../../../dist/popup; sourceTree = "<group>"; };
+		E0CD5183300303BA00ADC42A /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = ../../../dist/background.js; sourceTree = "<group>"; };
+		E0CD5184300303BA00ADC42A /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = ../../../dist/icons; sourceTree = "<group>"; };
+		E0CD5185300303BA00ADC42A /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = ../../../dist/manifest.json; sourceTree = "<group>"; };
+		E0CD5186300303BA00ADC42A /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = content.js; path = ../../../dist/content.js; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E0CD5151300303B800ADC42A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0CD516C300303B900ADC42A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E0CD514B300303B800ADC42A = {
+			isa = PBXGroup;
+			children = (
+				E0CD5156300303B800ADC42A /* Notion Clipper */,
+				E0CD5173300303B900ADC42A /* Notion Clipper Extension */,
+				E0CD5155300303B800ADC42A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E0CD5155300303B800ADC42A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E0CD5154300303B800ADC42A /* Notion Clipper.app */,
+				E0CD516F300303B900ADC42A /* Notion Clipper Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E0CD5156300303B800ADC42A /* Notion Clipper */ = {
+			isa = PBXGroup;
+			children = (
+				E0CD5157300303B800ADC42A /* AppDelegate.swift */,
+				E0CD5163300303B800ADC42A /* ViewController.swift */,
+				E0CD5165300303B800ADC42A /* Main.storyboard */,
+				E0CD5168300303B900ADC42A /* Assets.xcassets */,
+				E0CD516A300303B900ADC42A /* Info.plist */,
+				E0CD5159300303B800ADC42A /* Resources */,
+			);
+			path = "Notion Clipper";
+			sourceTree = "<group>";
+		};
+		E0CD5159300303B800ADC42A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E0CD515A300303B800ADC42A /* Main.html */,
+				E0CD515D300303B800ADC42A /* Icon.png */,
+				E0CD515F300303B800ADC42A /* Style.css */,
+				E0CD5161300303B800ADC42A /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E0CD5173300303B900ADC42A /* Notion Clipper Extension */ = {
+			isa = PBXGroup;
+			children = (
+				E0CD5180300303BA00ADC42A /* Resources */,
+				E0CD5174300303B900ADC42A /* SafariWebExtensionHandler.swift */,
+				E0CD5176300303B900ADC42A /* Info.plist */,
+			);
+			path = "Notion Clipper Extension";
+			sourceTree = "<group>";
+		};
+		E0CD5180300303BA00ADC42A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E0CD5181300303BA00ADC42A /* options */,
+				E0CD5182300303BA00ADC42A /* popup */,
+				E0CD5183300303BA00ADC42A /* background.js */,
+				E0CD5184300303BA00ADC42A /* icons */,
+				E0CD5185300303BA00ADC42A /* manifest.json */,
+				E0CD5186300303BA00ADC42A /* content.js */,
+			);
+			name = Resources;
+			path = "Notion Clipper Extension";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E0CD5153300303B800ADC42A /* Notion Clipper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E0CD517D300303B900ADC42A /* Build configuration list for PBXNativeTarget "Notion Clipper" */;
+			buildPhases = (
+				E0CD5150300303B800ADC42A /* Sources */,
+				E0CD5151300303B800ADC42A /* Frameworks */,
+				E0CD5152300303B800ADC42A /* Resources */,
+				E0CD517C300303B900ADC42A /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E0CD5172300303B900ADC42A /* PBXTargetDependency */,
+			);
+			name = "Notion Clipper";
+			packageProductDependencies = (
+			);
+			productName = "Notion Clipper";
+			productReference = E0CD5154300303B800ADC42A /* Notion Clipper.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E0CD516E300303B900ADC42A /* Notion Clipper Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E0CD5179300303B900ADC42A /* Build configuration list for PBXNativeTarget "Notion Clipper Extension" */;
+			buildPhases = (
+				E0CD516B300303B900ADC42A /* Sources */,
+				E0CD516C300303B900ADC42A /* Frameworks */,
+				E0CD516D300303B900ADC42A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Notion Clipper Extension";
+			packageProductDependencies = (
+			);
+			productName = "Notion Clipper Extension";
+			productReference = E0CD516F300303B900ADC42A /* Notion Clipper Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E0CD514C300303B800ADC42A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					E0CD5153300303B800ADC42A = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					E0CD516E300303B900ADC42A = {
+						CreatedOnToolsVersion = 26.6;
+					};
+				};
+			};
+			buildConfigurationList = E0CD514F300303B800ADC42A /* Build configuration list for PBXProject "Notion Clipper" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E0CD514B300303B800ADC42A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E0CD5155300303B800ADC42A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E0CD5153300303B800ADC42A /* Notion Clipper */,
+				E0CD516E300303B900ADC42A /* Notion Clipper Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E0CD5152300303B800ADC42A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0CD515E300303B800ADC42A /* Icon.png in Resources */,
+				E0CD5167300303B800ADC42A /* Main.storyboard in Resources */,
+				E0CD5162300303B800ADC42A /* Script.js in Resources */,
+				E0CD515C300303B800ADC42A /* Main.html in Resources */,
+				E0CD5169300303B900ADC42A /* Assets.xcassets in Resources */,
+				E0CD5160300303B800ADC42A /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0CD516D300303B900ADC42A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0CD518C300303BA00ADC42A /* content.js in Resources */,
+				E0CD5187300303BA00ADC42A /* options in Resources */,
+				E0CD518A300303BA00ADC42A /* icons in Resources */,
+				E0CD518B300303BA00ADC42A /* manifest.json in Resources */,
+				E0CD5189300303BA00ADC42A /* background.js in Resources */,
+				E0CD5188300303BA00ADC42A /* popup in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E0CD5150300303B800ADC42A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0CD5164300303B800ADC42A /* ViewController.swift in Sources */,
+				E0CD5158300303B800ADC42A /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0CD516B300303B900ADC42A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0CD5175300303B900ADC42A /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E0CD5172300303B900ADC42A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E0CD516E300303B900ADC42A /* Notion Clipper Extension */;
+			targetProxy = E0CD5171300303B900ADC42A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		E0CD515A300303B800ADC42A /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E0CD515B300303B800ADC42A /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		E0CD5165300303B800ADC42A /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E0CD5166300303B800ADC42A /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		E0CD5177300303B900ADC42A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E0CD5178300303B900ADC42A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		E0CD517A300303B900ADC42A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Notion Clipper Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Notion Clipper Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.feras.notion-clipper.Extension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E0CD517B300303B900ADC42A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Notion Clipper Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Notion Clipper Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.feras.notion-clipper.Extension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E0CD517E300303B900ADC42A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Notion Clipper/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Notion Clipper";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.feras.notion-clipper";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E0CD517F300303B900ADC42A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Notion Clipper/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Notion Clipper";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.feras.notion-clipper";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E0CD514F300303B800ADC42A /* Build configuration list for PBXProject "Notion Clipper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E0CD5177300303B900ADC42A /* Debug */,
+				E0CD5178300303B900ADC42A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E0CD5179300303B900ADC42A /* Build configuration list for PBXNativeTarget "Notion Clipper Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E0CD517A300303B900ADC42A /* Debug */,
+				E0CD517B300303B900ADC42A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E0CD517D300303B900ADC42A /* Build configuration list for PBXNativeTarget "Notion Clipper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E0CD517E300303B900ADC42A /* Debug */,
+				E0CD517F300303B900ADC42A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E0CD514C300303B800ADC42A /* Project object */;
+}

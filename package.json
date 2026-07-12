@@ -1,0 +1,20 @@
+{
+  "name": "notion-clipper",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "safari": "node build.mjs && xcodebuild -project 'safari/Notion Clipper/Notion Clipper.xcodeproj' -scheme 'Notion Clipper' -configuration Debug -derivedDataPath safari/build build && open 'safari/build/Build/Products/Debug/Notion Clipper.app'"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.5.0"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.0"
+  }
+}

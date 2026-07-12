@@ -1,0 +1,12 @@
+node_modules/
+dist/
+
+# Xcode
+safari/**/build/
+safari/**/xcuserdata/
+safari/**/*.xcuserstate
+safari/**/DerivedData/
+safari/**/*.xcworkspace/xcuserdata/
+safari/**/.swiftpm/
+
+.DS_Store
